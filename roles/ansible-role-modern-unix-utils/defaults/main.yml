@@ -122,3 +122,12 @@ modern_unix_utils_list:
       - --strip=1
       - --no-anchored
       - sd
+
+  - name: gomi
+    intsll: true
+    github_repo: babarot/gomi
+    asset_name: gomi_Linux_x86_64.tar.gz
+    is_archive: true
+    extra_opts:
+      - --no-anchored
+      - gomi
