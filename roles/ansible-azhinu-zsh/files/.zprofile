@@ -20,7 +20,7 @@ fi
 # Editors
 #
 
-export EDITOR='nano'
+export EDITOR='micro'
 export VISUAL='atom'
 export PAGER='bat -p'
 
@@ -46,14 +46,14 @@ typeset -g POWERLEVEL9K_INSTANT_PROMPT=quiet
 #   $cdpath
 # )
 if [[ "$OSTYPE" == darwin* ]]; then
-# Set the list of directories that Zsh searches for programs.
-brewprefix=$([[ $(uname -m) == "x86_64" ]] && echo "/usr/local" || echo "/opt/homebrew")
-path=(
-  $brewprefix/{bin,sbin}
-  $brewprefix/opt/coreutils/libexec/gnubin
-  $brewprefix/opt/grep/libexec/gnubin
-  $path
-)
+  # Set the list of directories that Zsh searches for programs.
+  brewprefix=$([[ $(uname -m) == "x86_64" ]] && echo "/usr/local" || echo "/opt/homebrew")
+  path=(
+    $brewprefix/{bin,sbin}
+    $brewprefix/opt/coreutils/libexec/gnubin
+    $brewprefix/opt/grep/libexec/gnubin
+    $path
+  )
 fi
 #
 # Less
